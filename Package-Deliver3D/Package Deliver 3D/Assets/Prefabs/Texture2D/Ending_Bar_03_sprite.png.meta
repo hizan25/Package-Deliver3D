@@ -1,0 +1,160 @@
+fileFormatVersion: 2
+guid: e553ff8732b3b2c43b15a5c89342c1c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Ending_Bar_03_sprite
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ending_Bar_03_sprite
+      rect:
+        serializedVersion: 2
+        x: 25.07612
+        y: 251.07613
+        width: 446.84778
+        height: 58.847763
+      alignment: 9
+      pivot: {x: 0.5167842, y: 0.08367138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 199.49998, y: -29.500008}
+        - {x: -223.50002, y: -29.500008}
+        - {x: -223.50002, y: -7.5000076}
+        - {x: -171.50002, y: 16.499992}
+        - {x: -107.500015, y: 29.499996}
+        - {x: 223.5, y: 29.499996}
+        - {x: 223.5, y: -15.500008}
+      physicsShape:
+      - - {x: -137.50002, y: -7.5000076}
+        - {x: -48.500015, y: 0.49999237}
+        - {x: 48.499985, y: 7.4999924}
+        - {x: 128.49997, y: 11.499992}
+        - {x: 176.49998, y: 12.499992}
+        - {x: 209.49998, y: 6.4999924}
+        - {x: 219.49997, y: -4.5000095}
+        - {x: 222.49997, y: -3.5000076}
+        - {x: 222.49997, y: 10.499992}
+        - {x: 217.49997, y: 17.499992}
+        - {x: 212.49998, y: 22.499992}
+        - {x: 199.49998, y: 28.499989}
+        - {x: 162.49998, y: 28.499989}
+        - {x: 115.49998, y: 26.499992}
+        - {x: 28.499985, y: 21.499989}
+        - {x: -2.5000143, y: 19.499992}
+        - {x: -16.500015, y: 18.499989}
+        - {x: -57.500015, y: 15.499989}
+        - {x: -116.500015, y: 10.499992}
+        - {x: -171.50002, y: 5.4999905}
+        - {x: -201.5, y: 0.49999237}
+        - {x: -212.50002, y: -6.5000076}
+        - {x: -218.50002, y: -13.500008}
+        - {x: -221.50002, y: -18.500008}
+        - {x: -222.50002, y: -24.500008}
+        - {x: -220.50002, y: -26.500008}
+        - {x: -219.50002, y: -26.500008}
+        - {x: -207.5, y: -17.500008}
+        - {x: -192.50002, y: -13.500008}
+        - {x: -162.50002, y: -9.500009}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50060934ed744915af2b07a465a570ca
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Ending_Bar_03_sprite: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

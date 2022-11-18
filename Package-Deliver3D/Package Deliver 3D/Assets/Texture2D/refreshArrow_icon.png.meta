@@ -1,0 +1,174 @@
+fileFormatVersion: 2
+guid: 8a4debe1278c9f547b2db624f0b4d7c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: refreshArrow_icon
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 128
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: refreshArrow_icon
+      rect:
+        serializedVersion: 2
+        x: 3.005971
+        y: 5.026751
+        width: 119.96728
+        height: 117.89713
+      alignment: 9
+      pivot: {x: 0.5084222, y: 0.50020933}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -30.989613, y: -43.97532}
+        - {x: -59.989613, y: -43.97532}
+        - {x: -59.989613, y: 3.024681}
+        - {x: -55.989613, y: 47.02468}
+        - {x: -23.989613, y: 59.024677}
+        - {x: 14.010387, y: 59.024677}
+        - {x: 14.010387, y: 50.02468}
+        - {x: 10.010387, y: 41.02468}
+        - {x: -22.989613, y: -15.975319}
+        - {x: -26.989613, y: -40.97532}
+      - - {x: 32.010387, y: -58.975315}
+        - {x: -9.989613, y: -58.975315}
+        - {x: -9.989613, y: -34.97532}
+        - {x: 21.010387, y: 17.024681}
+        - {x: 26.010387, y: 43.02468}
+        - {x: 30.010387, y: 44.02468}
+        - {x: 60.010384, y: 44.02468}
+        - {x: 60.010384, y: -47.97532}
+      physicsShape:
+      - - {x: 60.010384, y: 15.02468}
+        - {x: 58.010387, y: 30.02468}
+        - {x: 60.010384, y: 35.02468}
+        - {x: 60.010384, y: 43.024677}
+        - {x: 31.010386, y: 43.024677}
+        - {x: 27.010387, y: 40.024677}
+        - {x: 31.010386, y: 11.024681}
+        - {x: 44.010384, y: 7.024681}
+        - {x: 37.010387, y: -26.975317}
+        - {x: -3.989612, y: -44.97532}
+        - {x: -8.989612, y: -46.97532}
+        - {x: -8.989612, y: -54.97532}
+        - {x: -7.9896126, y: -58.975315}
+        - {x: 15.010387, y: -58.975315}
+        - {x: 36.010387, y: -50.97532}
+        - {x: 53.010387, y: -30.975319}
+        - {x: 60.010384, y: -12.975319}
+      - - {x: -40.989613, y: -5.975319}
+        - {x: -41.98961, y: 15.02468}
+        - {x: -25.98961, y: 35.02468}
+        - {x: 13.010387, y: 46.024677}
+        - {x: 13.010387, y: 54.024677}
+        - {x: 9.010387, y: 58.02468}
+        - {x: 7.0103874, y: 59.024677}
+        - {x: -11.989613, y: 59.024677}
+        - {x: -34.989613, y: 52.02468}
+        - {x: -58.98961, y: 21.024681}
+        - {x: -58.98961, y: -39.975315}
+        - {x: -54.989613, y: -42.975315}
+        - {x: -31.989613, y: -42.975315}
+        - {x: -27.989613, y: -38.97532}
+        - {x: -27.989613, y: -16.975319}
+        - {x: -28.98961, y: -10.975319}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24408eede4834a5ea283593110f3acdb
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      refreshArrow_icon: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

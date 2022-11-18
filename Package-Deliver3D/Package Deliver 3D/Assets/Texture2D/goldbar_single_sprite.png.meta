@@ -1,0 +1,156 @@
+fileFormatVersion: 2
+guid: 0f83023d07e5e6e44932e68b750fdb0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: goldbar_single_sprite
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 216
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: goldbar_single_sprite
+      rect:
+        serializedVersion: 2
+        x: 17.07612
+        y: 9.042908
+        width: 178.88097
+        height: 175.94418
+      alignment: 9
+      pivot: {x: 0.5082927, y: 0.56243455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5166, y: -88.01501}
+        - {x: -89.5166, y: -68.01501}
+        - {x: -89.5166, y: -35.015007}
+        - {x: -84.5166, y: -10.015007}
+        - {x: 12.483398, y: 87.98499}
+        - {x: 42.4834, y: 87.98499}
+        - {x: 89.4834, y: 68.98499}
+        - {x: 89.4834, y: 12.984993}
+        - {x: 67.4834, y: -22.015007}
+        - {x: -6.5166016, y: -88.01501}
+      physicsShape:
+      - - {x: 56.4834, y: -21.015007}
+        - {x: 86.4834, y: 10.984993}
+        - {x: 88.4834, y: 13.984993}
+        - {x: 88.4834, y: 26.984993}
+        - {x: 85.4834, y: 64.984985}
+        - {x: 82.4834, y: 69.984985}
+        - {x: 61.483395, y: 77.984985}
+        - {x: 34.4834, y: 85.98499}
+        - {x: 23.483398, y: 86.98499}
+        - {x: 17.483398, y: 86.98499}
+        - {x: 12.483398, y: 84.98499}
+        - {x: -80.5166, y: -8.015007}
+        - {x: -81.5166, y: -11.015007}
+        - {x: -88.5166, y: -43.015003}
+        - {x: -88.5166, y: -59.015007}
+        - {x: -85.5166, y: -63.015007}
+        - {x: -65.516594, y: -73.01501}
+        - {x: -33.5166, y: -86.01501}
+        - {x: -23.516602, y: -87.015}
+        - {x: -9.516602, y: -87.015}
+        - {x: -6.5166016, y: -85.01501}
+        - {x: 4.4833984, y: -75.015}
+        - {x: 31.483397, y: -46.015007}
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7531bbcc82483596e14bca82be9a5b
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      goldbar_single_sprite: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

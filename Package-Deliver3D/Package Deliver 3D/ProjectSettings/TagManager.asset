@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Car
+  - Opponent
+  - Obstacle
+  - FxTemporaire
+  - RewardBarrier
+  - Barrier
+  - Ground
+  - UproadCubes
+  - CollectableCube
+  - Gem
+  - Space
+  - 10XBarrier
+  - FinishLine
+  - GemUpperRoadFinish
+  - HighWall
+  - CheckPoint
+  - Box
+  - Multiplicator
+  - Step
+  - Particle
+  - Stack
+  - Missile
+  - Bullet
+  - EnemyBullet
+  - ENV
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - PhysicsElements
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

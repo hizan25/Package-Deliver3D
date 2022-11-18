@@ -1,0 +1,205 @@
+fileFormatVersion: 2
+guid: f14f7d5186bded64bb01fb2d21c1d920
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Fever_HalfCircle_01
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fever_HalfCircle_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 103.07612
+        width: 512
+        height: 172.89713
+      alignment: 9
+      pivot: {x: 0.5, y: 0.88447905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -247, y: 35.475327}
+        - {x: -256, y: 58.475327}
+        - {x: -256, y: 74.47533}
+        - {x: -208.99998, y: 86.47533}
+        - {x: -192, y: 86.47533}
+        - {x: -18, y: -22.524673}
+        - {x: 190, y: 86.47533}
+        - {x: 202, y: 86.47533}
+        - {x: 256, y: 72.47533}
+        - {x: 256, y: 45.475327}
+        - {x: 190, y: -28.524673}
+        - {x: 120.00001, y: -68.52467}
+        - {x: 60.000004, y: -86.52467}
+        - {x: -52.999996, y: -86.52467}
+        - {x: -103, y: -77.52467}
+        - {x: -180, y: -31.524673}
+      physicsShape:
+      - - {x: 98.99999, y: -69.52467}
+        - {x: 116.99999, y: -62.524673}
+        - {x: 143, y: -50.524666}
+        - {x: 157, y: -42.524673}
+        - {x: 170.99998, y: -33.524673}
+        - {x: 186, y: -21.524673}
+        - {x: 199, y: -11.524673}
+        - {x: 231, y: 20.47533}
+        - {x: 241.99998, y: 35.475327}
+        - {x: 249, y: 45.475327}
+        - {x: 254, y: 56.475327}
+        - {x: 256, y: 62.475327}
+        - {x: 256, y: 69.47533}
+        - {x: 247, y: 73.47533}
+        - {x: 234.99998, y: 75.47533}
+        - {x: 224, y: 78.47533}
+        - {x: 199, y: 85.47533}
+        - {x: 195, y: 85.47533}
+        - {x: 173, y: 59.475327}
+        - {x: 166, y: 49.475327}
+        - {x: 145, y: 29.475327}
+        - {x: 127, y: 16.475327}
+        - {x: 115, y: 8.475327}
+        - {x: 91.99999, y: -4.5246735}
+        - {x: 78, y: -10.524673}
+        - {x: 52.999996, y: -18.524673}
+        - {x: 26.999998, y: -23.524673}
+        - {x: 18, y: -24.524673}
+        - {x: -16, y: -25.524666}
+        - {x: -17, y: -24.524673}
+        - {x: -39, y: -21.524673}
+        - {x: -64, y: -15.524673}
+        - {x: -79, y: -10.524673}
+        - {x: -89, y: -6.524666}
+        - {x: -91, y: -6.524666}
+        - {x: -114, y: 6.4753304}
+        - {x: -122, y: 11.475327}
+        - {x: -146.99998, y: 29.475327}
+        - {x: -155, y: 35.475327}
+        - {x: -176, y: 56.475327}
+        - {x: -199, y: 85.47533}
+        - {x: -206, y: 84.47533}
+        - {x: -225, y: 79.47533}
+        - {x: -241.99998, y: 74.47533}
+        - {x: -253, y: 71.47533}
+        - {x: -256, y: 69.47533}
+        - {x: -256, y: 64.47533}
+        - {x: -250, y: 50.475327}
+        - {x: -241.99998, y: 37.475327}
+        - {x: -228, y: 19.475327}
+        - {x: -201, y: -7.5246735}
+        - {x: -193, y: -14.524673}
+        - {x: -175, y: -29.524673}
+        - {x: -158.99998, y: -40.524666}
+        - {x: -146.99998, y: -47.524673}
+        - {x: -127, y: -57.524673}
+        - {x: -111, y: -64.52467}
+        - {x: -91.99999, y: -71.52467}
+        - {x: -75, y: -76.52467}
+        - {x: -51, y: -81.52467}
+        - {x: -39, y: -83.52467}
+        - {x: -24, y: -85.52467}
+        - {x: 19.999998, y: -85.52467}
+        - {x: 31, y: -84.52467}
+        - {x: 64, y: -80.52466}
+        - {x: 76, y: -76.52467}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ba97507e5048a0b1b2958203105755
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Fever_HalfCircle_01: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,186 @@
+fileFormatVersion: 2
+guid: 3b3e41c9509be104c9a0c4e23a639946
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: MuscleEmoticon
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 256
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MuscleEmoticon
+      rect:
+        serializedVersion: 2
+        x: 10.026751
+        y: 0
+        width: 237.9465
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49579737, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -115, y: -128}
+        - {x: -118.99999, y: -126}
+        - {x: -118.99999, y: -63}
+        - {x: -117, y: -24}
+        - {x: -77, y: 128}
+        - {x: 6, y: 128}
+        - {x: 17, y: 66}
+        - {x: -24, y: 46}
+        - {x: -20, y: -8}
+        - {x: 51.999996, y: 11}
+        - {x: 97, y: -7}
+        - {x: 119.00001, y: -43}
+        - {x: 119.00001, y: -98}
+        - {x: 68, y: -128}
+      physicsShape:
+      - - {x: 100, y: -102}
+        - {x: 113, y: -90}
+        - {x: 118.99999, y: -77}
+        - {x: 118.99999, y: -58.999996}
+        - {x: 115.99999, y: -51}
+        - {x: 114, y: -45.999996}
+        - {x: 109, y: -39}
+        - {x: 88, y: -17}
+        - {x: 71, y: -7}
+        - {x: 50, y: 0}
+        - {x: 21.999998, y: 1}
+        - {x: 7, y: -4}
+        - {x: -12, y: -17}
+        - {x: -36, y: -42.999996}
+        - {x: -43.999996, y: -57}
+        - {x: -46, y: -52}
+        - {x: -43, y: -29.999998}
+        - {x: -42, y: -22}
+        - {x: -40, y: 17}
+        - {x: -30, y: 45.999996}
+        - {x: -25, y: 47}
+        - {x: -10.999999, y: 56}
+        - {x: 6, y: 72}
+        - {x: 10, y: 85}
+        - {x: 5, y: 110}
+        - {x: -7, y: 118.99999}
+        - {x: -23, y: 125}
+        - {x: -36, y: 128}
+        - {x: -53.999996, y: 128}
+        - {x: -62, y: 120.99999}
+        - {x: -76, y: 102}
+        - {x: -80, y: 91}
+        - {x: -84, y: 66}
+        - {x: -86.99999, y: 42}
+        - {x: -107.99999, y: -12}
+        - {x: -112, y: -25}
+        - {x: -114, y: -41}
+        - {x: -116, y: -74}
+        - {x: -118.99999, y: -91}
+        - {x: -118.99999, y: -116.99999}
+        - {x: -117.99999, y: -122}
+        - {x: -107.99999, y: -128}
+        - {x: -84, y: -127}
+        - {x: -58, y: -126}
+        - {x: -29, y: -128}
+        - {x: 31, y: -128}
+        - {x: 47.999996, y: -126}
+        - {x: 73, y: -116.99999}
+        - {x: 90.99999, y: -107.99999}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e1715f36fc4b2aa4cff49a45928deb
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MuscleEmoticon: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

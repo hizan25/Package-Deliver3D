@@ -1,0 +1,184 @@
+fileFormatVersion: 2
+guid: c3ed9d02464172d4e83b179467126f52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Ending_Bar_01_sprite
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ending_Bar_01_sprite
+      rect:
+        serializedVersion: 2
+        x: 19.07612
+        y: 158.07613
+        width: 462.89713
+        height: 158.89711
+      alignment: 9
+      pivot: {x: 0.51182836, y: 0.6162722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -217.52469, y: -39.52468}
+        - {x: -231.52467, y: -22.524681}
+        - {x: -231.52467, y: 28.475319}
+        - {x: -215.52469, y: 47.47532}
+        - {x: -193.52469, y: 51.47532}
+        - {x: -165.52469, y: 55.47532}
+        - {x: -129.52469, y: 59.47532}
+        - {x: -26.524689, y: 67.47532}
+        - {x: 58.475307, y: 73.47532}
+        - {x: 91.47531, y: 75.47532}
+        - {x: 161.47531, y: 79.47532}
+        - {x: 213.47531, y: 79.47532}
+        - {x: 227.47531, y: 66.47532}
+        - {x: 231.47531, y: 54.47532}
+        - {x: 231.47531, y: -58.52468}
+        - {x: 227.47531, y: -69.52468}
+        - {x: 212.47531, y: -79.52468}
+        - {x: 167.47531, y: -79.52468}
+        - {x: 74.47531, y: -72.52468}
+        - {x: -56.52469, y: -60.52468}
+        - {x: -131.52469, y: -53.52468}
+        - {x: -204.52467, y: -43.52468}
+      physicsShape:
+      - - {x: 231.47531, y: -44.52468}
+        - {x: 231.47531, y: 44.47532}
+        - {x: 230.47531, y: 55.47532}
+        - {x: 229.47531, y: 61.475315}
+        - {x: 219.4753, y: 73.47532}
+        - {x: 207.47531, y: 78.47531}
+        - {x: 167.47531, y: 78.47531}
+        - {x: 123.4753, y: 76.47532}
+        - {x: 71.47531, y: 73.47532}
+        - {x: 25.47531, y: 70.47532}
+        - {x: -41.52469, y: 65.47532}
+        - {x: -77.52469, y: 62.47532}
+        - {x: -99.52468, y: 60.47532}
+        - {x: -130.52469, y: 58.475315}
+        - {x: -148.52469, y: 56.47532}
+        - {x: -193.52469, y: 49.47532}
+        - {x: -210.52467, y: 46.47532}
+        - {x: -217.52469, y: 41.47532}
+        - {x: -227.52469, y: 32.47532}
+        - {x: -230.52467, y: 24.475319}
+        - {x: -230.52467, y: -17.524681}
+        - {x: -228.52467, y: -24.524677}
+        - {x: -216.52469, y: -36.52468}
+        - {x: -205.52467, y: -40.524677}
+        - {x: -187.52469, y: -43.52468}
+        - {x: -173.52469, y: -45.52468}
+        - {x: -116.52469, y: -52.52468}
+        - {x: -79.52469, y: -56.52468}
+        - {x: -19.524689, y: -62.52468}
+        - {x: 1.4753113, y: -64.52468}
+        - {x: 23.475311, y: -66.52468}
+        - {x: 57.47531, y: -69.52468}
+        - {x: 94.47531, y: -72.52468}
+        - {x: 134.47531, y: -75.52468}
+        - {x: 180.47531, y: -78.52468}
+        - {x: 210.47531, y: -78.52468}
+        - {x: 219.4753, y: -72.52468}
+        - {x: 225.47531, y: -66.52468}
+        - {x: 230.47531, y: -55.52468}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c797ca3218493e8877d2c223e165a6
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Ending_Bar_01_sprite: 21300000
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
